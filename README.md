@@ -48,8 +48,6 @@ DuckDB CLI (optional):
 duckdb -c ".read analysis.sql"
 ```
 
-## Quick Deployment Checklist (Before Submitting)
+## Quick Deployment Checklist 
 
-1. **GitHub repo:** Push this folder to a **new public GitHub repository** (created after Dec 21, 12 AM).
-2. **Live dashboard link:** Open [share.streamlit.io](https://share.streamlit.io) → connect your repo → main file `app.py` → Deploy (public, no login required).
-3. **Report link:** Upload `zippto_night_owl_report.pdf` to Google Drive (*Anyone with the link can view*) or link the raw PDF directly from your public GitHub repo.
+ **Live dashboard link:** https://zippto-night-owl-wa44kgkq6xrzn84tcy2qeg.streamlit.app/
